@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+</style>
+<body>
+    <script>
+        //1.操作元素内容
+        /**
+         * 操作元素内容是指通过JavaScript修改HTML元素的文本或HTML结构
+         * 常用的方法有innerHTML、textContent和innerText
+         * innerHTML用于获取或设置元素的HTML内容，可以包含HTML标签
+         * textContent用于获取或设置元素的文本内容，不会解析HTML标签
+         * innerText类似于textContent，但会考虑CSS样式（如隐藏元素）
+         * 例如：
+         * const box = document.querySelector('.box');
+         * box.innerHTML = '<strong>新内容</strong>'; // 设置HTML内容
+         * box.textContent = '纯文本内容'; // 设置文本内容
+         * box.innerText = '显示的文本内容'; // 设置显示的文本内容
+         * 以下是案例
+         */
+        const box = document.createElement('div');
+        box.className = 'box';
+        box.innerHTML = '<strong>新内容</strong>'; // 设置HTML内容
+        document.body.appendChild(box); // 将元素添加到页面中
+        console.log('innerHTML:', box.innerHTML); // 输出: <strong>新内容</strong>
+        box.textContent = '纯文本内容'; // 设置文本内容
+        console.log('textContent:', box.textContent); // 输出: 纯文本内容
+        box.innerText = '显示的文本内容'; // 设置显示的文本内容
+        console.log('innerText:', box.innerText); // 输出: 显示的文本内容
+
+        //2.操作元素常见的属性
+        // 
+        //  2.1. 获取图片元素
+        // const img = document.querySelector('img')
+        // // 2.2. 修改图片对象的属性
+        // img.src = './images/2.webp'
+        // img.title='pink老师的艺术照
+        //
+        //
+   
+        //3.操作元素的样式
+        /**
+         *  
+         * 常用的方法有style属性和classList属性
+         * style属性用于直接修改元素的内联样式
+         * classList属性用于操作元素的类名，可以添加、删除或切换类名
+         * 例如：
+         * const box = document.querySelector('.box');
+         * box.style.backgroundColor = 'blue'; // 修改内联样式
+         * box.classList.add('new-class'); // 添加类名
+         * box.classList.remove('old-class'); // 删除类名
+         * box.classList.toggle('active'); // 切换类名
+         * 以下是案例
+         * /
+         *  const boxStyle = document.querySelector('.box');
+         *  boxStyle.style.width = '150px'; // 修改内联样式
+         * boxStyle.style.height = '150px';
+         * boxStyle.style.backgroundColor = 'green'; // 修改内联样式
+         * boxStyle.classList.add('new-class'); // 添加类名
+         * console.log('类名添加后:', boxStyle.className); // 输出: box new-class
+         * boxStyle.classList.remove('new-class'); // 删除类名
+         * console.log('类名删除后:', boxStyle.className); // 输出: box
+         * boxStyle.classList.toggle('active'); // 切换类名
+         * console.log('类名切换后:', boxStyle.className); // 输出: box active
+         */
+
+    </script>
+</body>
+</html>
