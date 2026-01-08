@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //变量起始值 终止条件 变量变化量 不会就remake吧
+     // 终止条件注意 ！==
+
+     //循环结束 break
+     //循环跳出 continue
+     //循环嵌套 for while do while
+
+     // ATM案例
+
+     let balance = 1000
+
+     while (1) {
+
+     let re = +prompt(`请输入操作:
+      1.存钱
+      2.取钱
+      3.查询余额
+      4.退出`)
+
+       if(re === 4) break
+
+     switch (re) {
+        case 1:
+          //存钱
+          balance += +prompt("请输入存款金额")
+          alert("存款成功，当前余额为：" + balance)
+          break
+
+        case 2:
+          //取钱
+          if (balance < +prompt("请输入取款金额")) {
+            alert("余额不足")
+          } else {
+            balance -= +prompt("请输入取款金额")
+          }
+          alert("取款成功，当前余额为：" + balance)
+          break
+        case 3:
+          //查询余额
+          alert("余额为：" + balance)
+          break
+        }
+        if(re === 4)
+          break
+      }
+      
+      //  数学原理: gcd(a,b) = gcd(b,a%b) 直到b=0，a为gcd值
+      //  
+      // while (b!==0){
+      //   let temp = b
+      //   b = a % b
+      //   a = temp
+      //  }
+      //  return a;
+         
+         
+
+      // for循环 for(let i = 0; i < 10; i++) 
+
+      for (let i = 0; i < 10; i++) {
+        console.log(i)
+      }
+  </script>
+</body>
+</html>

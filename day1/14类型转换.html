@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+     //类型转换：隐式转换 显式转换
+  
+  //隐式转换： +号【两边】只要有一个是字符串，就会全转成字符串
+  // 其他运算符两边都是数字，就会全转成数字
+  console.log(1+1)
+  console.log('age'+1)//age1
+  console.log(2-2)
+  console.log(2-'2') //0
+  console.log(+"123") //123 “正”+号可以把字符串转成数字
+
+  //显式转换
+  let str1 = '123'
+  console.log(Number(str1)) //123
+  console.log(Number('12a')) //NaN
+
+  // let num2 = Number(prompt('请输入一个数字'))
+  let num2 = +prompt('请输入一个数字')
+
+  console.log(parseInt('12px'))
+  console.log(parseInt('12.3px'))
+  console.log(parseFloat('12.3.4px'))
+
+  let num3 = +prompt('请输入第二个数字')
+  alert(num2 - num3)
+
+
+  </script>
+</body>
+</html>

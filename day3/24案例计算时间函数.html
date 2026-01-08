@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+</body>
+<script>
+  //转换时间案例
+  //1.用户输入秒数
+  let seconds = +prompt("请输入秒数:")
+
+  //2.封装函数
+  function formatTime(t) {
+    let h = Math.floor(t / 3600 % 24) //math.floor
+    let m = Math.floor((t % 3600) / 60)
+    let s = t % 60
+
+    // h = parseInt(t / 3600 % 24)
+    // m = parseInt(t / 60 % 60)
+    // s = parseInt(t % 60) 有什么区别？
+    // parseInt 和 Math.floor 的区别
+    // parseInt 会将字符串转换为整数，遇到非数字字符停止转换
+    // Math.floor 会对数字进行向下取整
+    // 例如：parseInt("12.34abc") 返回 12，而 Math.floor(12.34) 返回 12
+    
+
+    //补零
+    h = h < 10 ? "0" + h : h
+    m = m < 10 ? "0" + m : m
+    s = s < 10 ? "0" + s : s
+
+    return h + ":" + m + ":" + s
+
+  }
+
+  //3.调用函数
+
+
+  
+</script>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //对象：属性和方法的集合
+
+    //创建对象的方式一：对象字面量
+    let person = {
+      name: '张三',
+      age: 20,
+      sayHello: function(){
+        console.log('大家好，我是'+ this.name)
+      }
+    }
+
+    console.log(person.name)
+    console.log(person.age)
+    person.sayHello()
+
+    //创建对象的方式二：构造函数
+    function Person(name, age){
+      this.name = name
+      this.age = age
+      this.sayHello = function(){
+        console.log('大家好，我是'+ this.name)
+      }
+    }
+
+    let person1 = new Person('李四', 25)
+    console.log(person1.name)
+    console.log(person1.age)
+    person1.sayHello()
+
+    //创建对象的方式三：Object.create()
+    let animal = {
+      species: '动物',
+      makeSound: function(){
+        console.log('动物发出声音')
+      }
+    }
+    let dog = Object.create(animal)
+    dog.species = '狗'
+    dog.makeSound = function(){
+      console.log('汪汪汪')
+    }
+
+    console.log(dog.species)
+    dog.makeSound()
+    console.log(Object.getPrototypeOf(dog) === animal) // true
+
+    // 对象的操作
+    let car = {
+      brand: 'Toyota',
+      model: 'Camry',
+      year: 2020
+    }
+    // 访问属性
+    console.log(car.brand) // Toyota
+    console.log(car['model']) // Camry
+    // 添加属性
+    car.color = 'Red'
+    console.log(car.color) // Red
+    // 修改属性
+    car.year = 2021
+    console.log(car.year) // 2021
+    // 删除属性
+    delete car.model
+    console.log(car.model) // undefined
+    //查找属性
+    console.log('brand' in car) // true
+    console.log(car.hasOwnProperty('model')) // false
+    console.log(car['year']) 
+    console.log(car['brand']) // Toyota []要加括号
+
+    //对象方法
+    car.start = function(){
+      console.log('汽车启动')
+    }
+    
+    //遍历对象
+    for(let key in car){
+      console.log(key + ': ' + car[key])
+    }
+
+    //数学内置对象
+    console.log(Math.PI) // 3.141592653589793
+    console.log(Math.sqrt(16)) // 4
+    console.log(Math.random()) // 0到1之间的随机数
+    console.log(Math.floor(4.7)) // 4
+    console.log(Math.ceil(4.3)) // 5
+    console.log(Math.max(1, 5, 3)) // 5
+    console.log(Math.min(1, 5, 3)) // 1
+    
+  </script>
+</body>
+</html>

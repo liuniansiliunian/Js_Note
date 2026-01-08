@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //1. 定义函数
+    function myFunction() {
+      console.log("Hello World!")
+    }
+
+    //2. 调用函数
+    myFunction();
+    //3. 带参数的函数
+    function myFunctionWithArgs(name, age) {
+      console.log("My name is " + name + " and I am " + age + " years old.")
+    }
+
+    // 函数返回值
+    function myFunctionWithReturn() {
+      return "Hello World!"
+    }
+    // 没return语句的函数返回undefined
+
+    //4. 调用带参数的函数
+    myFunctionWithArgs("John", 30); 
+
+    //默认参数
+    function myFunctionWithDefaults(name = "John", age = 30) {
+      console.log("My name is " + name + " and I am " + age + " years old.")
+    }
+
+    myFunctionWithDefaults(); //输出 "My name is John and I am 30 years old."
+    myFunctionWithDefaults("Jane"); //输出 "My name is Jane and I am 30 years old."
+    myFunctionWithDefaults("Bob", 40); //输出 "My name is Bob and I am 40 years old." 
+
+    //5. 匿名函数 是什么？
+    // 匿名函数是没有名字的函数，可以直接使用。
+    // 匿名函数可以作为参数传递给其他函数，也可以作为函数的返回值。
+    // 匿名函数的语法：function(参数列表){函数体}
+    // 匿名函数的特点：
+    // 1. 匿名函数只能使用一次。
+    // 2. 匿名函数不能有自己的属性和方法。
+    // 3. 匿名函数不能使用arguments对象。
+    // 4. 匿名函数不能使用this关键字。 
+    var myFunc = function() { //表达式
+      console.log("Hello World!")
+    } //
+
+    myFunc(); //输出 "Hello World!"
+
+    //6. 立即执行函数表达式
+    (function() {console.log("Hello World!")})(); //输出 "Hello World!" 小括号扩起来 再加个(里面本质调用了匿名函数) 一定要加分号;
+
+    //7. 逻辑中断
+    function testBreak() {
+      console.log("Start");
+      return; //函数执行到return时会中断，后面的代码不会执行
+      console.log("End"); //不会执行
+    }
+    testBreak(); //输出 "Start"
+    
+
+    
+
+
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+  //1.赋值运算符 num += 1；
+
+  //2.一元运算符 ++num; 注意左值表达式和右值表达式（但js没有）
+
+  //3.比较运算符 > < >= <= 
+  // == 值相等（有隐式转换） === 值和类型相等
+  console.log(1 == '1') //true
+  console.log(1 === '1') //false
+
+  console.log('a'<'b')//true 比较ASCII码
+  console.log('aa'<'ab')//true
+  console.log('aa'<'aac')//true
+
+  //!= 值不相等!== 值和类型不相等
+
+  console.log(NaN === NaN) //false  NaN不等于任何 涉及到NaN结果都是false
+
+  //4.逻辑运算符 && 权重高一点|| !
+</script>
+</body>
+
+</html>

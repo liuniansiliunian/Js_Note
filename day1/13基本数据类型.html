@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //js 弱数据类型 java强数据类型（int）
+ 
+    // 1. 数字类型 
+    var num1 = 10
+
+    // 计算错误得到NaN 不是一个数字 not a number
+
+    // 2. 字符串类型string'' "" ``都行
+  let age = 18
+
+  document.write("我的年龄是" + age + "岁") //原来write和writeln都换不了行
+  
+  //模版字符串 外面`` 里面${}
+  let name = "小明"
+  let message = `我的名字是${name}`
+  document.writeln("<br>")
+  document.writeln(message)
+
+  //案例
+
+  let uname = 'xiaoming'
+   
+  let uage = 18
+ // 换行输出
+  document.writeln("<br>")
+  document.writeln(`你是${uname}，今年 ${uage}岁了`)
+
+  // 3. 布尔类型 boolean true false
+  
+  let flag = true
+  let flag1 = false
+
+  // 4. null 和 undefined声明一个变量未赋值
+  let nullVar = null
+  
+  let undefinedLet = undefined
+
+  console.log(null+1) //1
+
+  console.log(undefined+1) //NaN
+
+  // 5. 检测数据类型 typeof
+
+  let num = 10
+  console.log(typeof num) //number
+
+  let str = "hello"
+  console.log(typeof str) //string
+  
+  let obj = null
+  console.log(typeof obj) //object
+
+
+  </script>
+
+
+
+
+
+</body>
+</html>
